@@ -1,0 +1,42 @@
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.exe
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.deps.json
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.runtimeconfig.json
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.dll
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.pdb
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.AssemblyInfo.cs
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.dll
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\obj\Debug\net8.0\refint\VankovPV_01_01.dll
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.pdb
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.genruntimeconfig.cache
+C:\Users\user\Desktop\Новая папка (14)\x64\VankovPV_01_01\VankovPV_01_01\obj\Debug\net8.0\ref\VankovPV_01_01.dll
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.exe
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.deps.json
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.runtimeconfig.json
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.dll
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.pdb
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.AssemblyInfoInputs.cache
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.AssemblyInfo.cs
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.csproj.CoreCompileInputs.cache
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.dll
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\obj\Debug\net8.0\refint\VankovPV_01_01.dll
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.pdb
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.genruntimeconfig.cache
+C:\Users\st310-02\Desktop\Ваньков\VankovPV_01_14\VankovPV_01_01\obj\Debug\net8.0\ref\VankovPV_01_01.dll
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.exe
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.deps.json
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.runtimeconfig.json
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.dll
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\bin\Debug\net8.0\VankovPV_01_01.pdb
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.AssemblyInfoInputs.cache
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.AssemblyInfo.cs
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.csproj.CoreCompileInputs.cache
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.dll
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\obj\Debug\net8.0\refint\VankovPV_01_01.dll
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.pdb
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\obj\Debug\net8.0\VankovPV_01_01.genruntimeconfig.cache
+C:\Users\st310-02\Desktop\Ваньков\VankovPN_01_14\VankovPV_01_01\obj\Debug\net8.0\ref\VankovPV_01_01.dll
